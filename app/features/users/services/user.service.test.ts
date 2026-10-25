@@ -12,8 +12,6 @@ vi.mock('../queries', () => ({
   assignRoleByKey: vi.fn(),
   assignRoleByName: vi.fn(),
   assignRole: vi.fn(),
-
-  assignRole: vi.fn(),
   findPaginated: vi.fn(),
   findById: vi.fn(),
   findByEmail: vi.fn(),
